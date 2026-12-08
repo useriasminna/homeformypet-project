@@ -3,15 +3,26 @@
 <hr>
 
 ## Overview
-*Home For My Pet* is a web application specially designed and developed for pet lovers located in Romania. The main role of the app is to help connect pet owners with people who offer their pet boarding and care services.<br>
-The main features of the app include:
-- Create an account;
-- Register as a Pet Sitter or Pet Owner;
-- Access to the Profile page;
-- Access to Chat;
-- Access to Home page where Pet Sitters can be filtered by location.<br>
 
-The site was developed using ReactJs and deployed on Firebase. The data was stored using the Firebase Firestore database.
-<br><br>
-The fully deployed project can be accessed at [this link](https://homeformypet-project.web.app).<br>
-The development is in process.<br>
+Home For My Pet provides a platform where pet owners can find and connect with pet sitters based on their location. Users can register as either a Pet Owner or a Pet Sitter and access features tailored to their role.
+
+## Features
+
+- **User Registration:** Create an account and register as a Pet Owner or Pet Sitter.
+- **User Profiles:** Access and manage user profile information.
+- **Messaging:** Communicate with other users through the built-in chat functionality.
+- **Location-based Search:** Browse and filter available pet sitters by location.
+
+## Technologies Used
+
+- **Frontend:** React.js
+- **Database:** Firebase Firestore
+- **Hosting:** Firebase Hosting
+
+## Live Application
+
+[Home For My Pet](https://homeformypet-project.web.app/)
+
+## Project Status
+
+This project was developed as part of my university final-year project in 2021. Development concluded as an academic project.
